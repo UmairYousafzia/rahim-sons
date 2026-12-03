@@ -1,17 +1,20 @@
 import { useState } from 'react';
 
 const projectsData = [
+{
+  id: 1,
+  title: '10kW Hybrid Solar Power System',
+  location: 'Ghauri Town, Phase 5, Islamabad',
+  category: 'solar',
+  badgeText: 'Solar & Net-Metering',
+  badgeClass: 'bg-blue-600 text-white',
+  image: '/assets/images/ghouritown.png',
+  description: 'Complete 10kW hybrid solar installation designed to provide reliable power generation, efficient energy management, and dependable backup power for residential use.'
+},
+
+
   {
-    id: 1,
-    title: '50kW Commercial Solar & Green Meter',
-    location: 'E-11 Markaz, Islamabad',
-    category: 'solar',
-    badgeText: 'Solar & Net-Metering',
-    badgeClass: 'bg-blue-600 text-white',
-    image: '/assets/images/5gridpanel.jpg',
-    description: 'Complete turnkey installation with elevated galvanized structure, on-grid inverter, and IESCO bi-directional net-metering approval.'
-  },
-  {
+    
     id: 2,
     title: 'Enterprise Data Rack & Fiber Cabling',
     location: 'Blue Area, Islamabad',
@@ -31,16 +34,7 @@ const projectsData = [
     image: '/assets/images/cameraa.jpg',
     description: 'Perimeter night-vision IP cameras, biometric turnstiles, and centralized 24/7 video wall monitoring room.'
   },
-  {
-    id: 4,
-    title: '20kW Hybrid Villa Solar + Lithium Bank',
-    location: 'F-7/2, Islamabad',
-    category: 'solar',
-    badgeText: 'Solar & Net-Metering',
-    badgeClass: 'bg-blue-600 text-white',
-    image: '/assets/images/solar-1.jpg',
-    description: 'Zero-transfer-time hybrid inverter paired with 15kWh lithium battery bank and active NEPRA net-metering export.'
-  },
+
   {
     id: 5,
     title: 'Commercial Plaza Main LT Panel & ATS',
@@ -71,16 +65,8 @@ const projectsData = [
     image: '/assets/images/construction.png',
     description: 'Turnkey structural RCC grey framework, raft foundation with subterranean retaining walls, and complete MEP conduit integration.'
   },
-  {
-    id: 8,
-    title: 'Luxury 1-Kanal Designer Villa Construction',
-    location: 'Sector B-17, Islamabad',
-    category: 'civil',
-    badgeText: 'Civil & Construction',
-    badgeClass: 'bg-blue-600 text-white',
-    image: '/assets/images/construction.png',
-    description: 'Complete architectural layout, high-tensile Grade-60 steel rebar structure, premium porcelain finishing, and solar-ready roof.'
-  }
+
+
 ];
 
 export default function Projects() {

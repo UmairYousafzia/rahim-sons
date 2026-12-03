@@ -608,26 +608,42 @@ export default function Home() {
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-7">
             {[
               {
-                quote: 'The team finished our 50kW installation on schedule and got the green meter approved without us chasing IESCO.',
-                name: 'Client Name',
-                role: 'Business Owner, Islamabad',
+                quote: 'Excellent service! The staff at Rahim and Sons Enterprises were very helpful and knowledgeable. They made the whole process easy and stress-free.',
+                name: 'Saliheen Khalid',
               },
               {
-                quote: 'Our office network and CCTV were set up cleanly, with neat racks and clear documentation. Support has been quick whenever we call.',
-                name: 'Client Name',
-                role: 'IT Manager, Blue Area',
+                quote: 'I recently had the pleasure of installing solar panels with Rahim and Sons Enterprises and I couldnt be happier with the experience! Their team was professional, knowledgeable, and courteous from start to finish.',
+                name: 'Hamza Jamal',
               },
               {
-                quote: 'Our electricity bill dropped sharply after the hybrid system went in, and the backup runs through load-shedding without a hitch.',
-                name: 'Client Name',
-                role: 'Homeowner, G-13',
+                quote: 'Very Responsible team . Very quick installation . Eng Talha Umair Khan is very Profesional and knows his work very well . They have a proactive approach . I am very satisfied with their services . And are highly recommended.',
+                name: 'Irfan Zahid',
+              },
+              {
+                quote: 'We had a 10kW solar system installed by Rahim & Sons Enterprises with a green meter, and we are blessed with amazing results, now paying zero electricity bills to WAPDA! Excellent installation, professional team, and outstanding post-installation services. Highly recommended!',
+                name: 'Dr Ayesha Khan',
+              },
+               {
+                quote: 'Great experience with Rahim & Sons Enterprises! Professional team, smooth installation, and excellent customer support. Truly satisfied with their solar services!',
+                name: 'Mahnoor Pervez',
+              },
+               {
+                quote: 'Rahim & Sons provided excellent solar installation services. Their team was cooperative, skilled, and delivered quality work. Very satisfied with their service!',
+                name: 'Ali Murtaza Hashmi',
+              },
+                  {
+                quote: 'Highly professional team with reliable solar solutions. The installation was completed perfectly, and their customer support was impressive. Definitely recommended!',
+                name: 'Mubasshir Ahmed',
+              },
+                {
+                quote: 'Very satisfied with Rahim & Sons Enterprises! Excellent workmanship, timely installation, and a friendly team. They truly deliver quality solar solutions at their best. Highly recommended!',
+                name: 'Muhammad Tariq',
               },
             ].map((t, i) => (
               <figure key={i} className="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col">
                 <blockquote className="text-slate-700 leading-relaxed flex-grow">“{t.quote}”</blockquote>
                 <figcaption className="mt-5 pt-4 border-t border-slate-200">
                   <div className="font-display font-bold text-navy-900 text-sm">{t.name}</div>
-                  <div className="text-xs text-slate-500 mt-0.5">{t.role}</div>
                 </figcaption>
               </figure>
             ))}
