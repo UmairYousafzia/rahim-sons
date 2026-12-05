@@ -594,18 +594,89 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ---------- 4. Testimonials ---------- */}
-      {/* NOTE: Replace these with real client reviews (with permission) before publishing. */}
+      {/* ---------- 4. Client Video Testimonials (Separate Category) ---------- */}
+      {/* Place your videos in public/assets/videos/ — no poster/thumbnail used */}
       <section className="py-20 sm:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto">
-            <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Client Feedback</span>
-            <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
-              What Our Clients Say
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-blue-600 border border-blue-100 font-display font-bold text-xs uppercase tracking-widest">
+              Video Testimonials
+            </span>
+            <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-3">
+              Client Video Stories
             </h2>
+            <p className="text-slate-600 mt-2.5 text-base">
+              Hear directly from our residential and commercial clients about their project experience.
+            </p>
           </div>
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-7">
+            {[
+              {
+                src: '/assets/videos/dilshadabbasi.mp4',
+                name: ' Mr. Dilshad abbasi',
+                service: 'Solar & Net-Metering System',
+                location: 'Ghouri town, phase 5, islamabad',
+              },
+            ].map((videoItem, idx) => (
+              <div
+                key={idx}
+                className="rounded-2xl bg-slate-50 border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl hover:border-blue-300 transition-all duration-300 hover-lift flex flex-col"
+              >
+                <div className="aspect-video bg-navy-950 w-full overflow-hidden">
+                  <video
+                    src={videoItem.src}
+                    controls
+                    preload="metadata"
+                    playsInline
+                    className="w-full h-full object-contain"
+                  >
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+                <div className="p-5 flex items-center justify-between gap-3">
+                  <div>
+                    <h3 className="font-display font-bold text-navy-900 text-sm">{videoItem.name}</h3>
+                    <p className="text-xs text-slate-500 mt-0.5">{videoItem.service}</p>
+                  </div>
+                  <span className="text-[11px] font-semibold text-blue-600 bg-blue-50 border border-blue-100 px-2.5 py-1 rounded-full shrink-0">
+                    {videoItem.location}
+                  </span>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ---------- 5. Google Reviews ---------- */}
+      <section className="py-20 sm:py-24 bg-slate-50 border-y border-slate-200/70">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto">
+            <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm mb-3">
+              <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z" />
+                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z" />
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z" />
+              </svg>
+              <span className="font-display font-bold text-xs text-navy-900">Google Reviews</span>
+              <span className="text-slate-300">|</span>
+              <span className="flex items-center gap-0.5 text-amber-400 text-xs" aria-label="5 out of 5 stars">
+                ★★★★★
+              </span>
+              <span className="font-display font-bold text-xs text-navy-900">5.0</span>
+            </div>
+
+            <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-navy-900">
+              What Our Clients Say
+            </h2>
+            <p className="text-slate-600 mt-2.5 text-base">
+              Verified feedback from clients across Islamabad and Rawalpindi.
+            </p>
+          </div>
+
+          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
                 quote: 'Excellent service! The staff at Rahim and Sons Enterprises were very helpful and knowledgeable. They made the whole process easy and stress-free.',
@@ -623,36 +694,79 @@ export default function Home() {
                 quote: 'We had a 10kW solar system installed by Rahim & Sons Enterprises with a green meter, and we are blessed with amazing results, now paying zero electricity bills to WAPDA! Excellent installation, professional team, and outstanding post-installation services. Highly recommended!',
                 name: 'Dr Ayesha Khan',
               },
-               {
+              {
                 quote: 'Great experience with Rahim & Sons Enterprises! Professional team, smooth installation, and excellent customer support. Truly satisfied with their solar services!',
                 name: 'Mahnoor Pervez',
               },
-               {
+              {
                 quote: 'Rahim & Sons provided excellent solar installation services. Their team was cooperative, skilled, and delivered quality work. Very satisfied with their service!',
                 name: 'Ali Murtaza Hashmi',
               },
-                  {
+              {
                 quote: 'Highly professional team with reliable solar solutions. The installation was completed perfectly, and their customer support was impressive. Definitely recommended!',
                 name: 'Mubasshir Ahmed',
               },
-                {
+              {
                 quote: 'Very satisfied with Rahim & Sons Enterprises! Excellent workmanship, timely installation, and a friendly team. They truly deliver quality solar solutions at their best. Highly recommended!',
                 name: 'Muhammad Tariq',
               },
-            ].map((t, i) => (
-              <figure key={i} className="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 flex flex-col">
-                <blockquote className="text-slate-700 leading-relaxed flex-grow">“{t.quote}”</blockquote>
-                <figcaption className="mt-5 pt-4 border-t border-slate-200">
-                  <div className="font-display font-bold text-navy-900 text-sm">{t.name}</div>
-                </figcaption>
-              </figure>
-            ))}
+            ].map((t, i) => {
+              const words = t.name.trim().split(/\s+/);
+              const initials = words.length >= 2
+                ? `${words[0][0]}${words[words.length - 1][0]}`.toUpperCase()
+                : words[0].slice(0, 2).toUpperCase();
+
+              return (
+                <figure
+                  key={i}
+                  className="group p-6 rounded-2xl bg-white border border-slate-200/90 shadow-sm hover:shadow-xl hover:border-blue-300 transition-all duration-300 hover-lift flex flex-col relative"
+                >
+                  {/* Top row: 5 stars & Google badge */}
+                  <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                    <div className="flex items-center gap-0.5 text-amber-400" aria-label="5 stars">
+                      {[...Array(5)].map((_, starIdx) => (
+                        <svg key={starIdx} className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                      ))}
+                    </div>
+                    <svg className="w-4 h-4 shrink-0 opacity-85 group-hover:opacity-100 transition-opacity" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
+                      <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z" />
+                      <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z" />
+                      <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z" />
+                    </svg>
+                  </div>
+
+                  {/* Quote */}
+                  <blockquote className="mt-4 text-sm text-slate-600 leading-relaxed flex-grow">
+                    “{t.quote}”
+                  </blockquote>
+
+                  {/* Author footer */}
+                  <figcaption className="mt-5 pt-4 border-t border-slate-100 flex items-center gap-3">
+                    <div className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-600 to-navy-900 text-white font-display font-bold text-xs flex items-center justify-center shrink-0 shadow-sm">
+                      {initials}
+                    </div>
+                    <div className="min-w-0">
+                      <div className="font-display font-bold text-navy-900 text-sm truncate">{t.name}</div>
+                      <div className="flex items-center gap-1 text-[11px] text-slate-500 mt-0.5">
+                        <svg className="w-3.5 h-3.5 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
+                        </svg>
+                        <span>Verified Google Review</span>
+                      </div>
+                    </div>
+                  </figcaption>
+                </figure>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* ---------- 5. FAQ ---------- */}
-      <section className="py-20 sm:py-24 bg-slate-50">
+      {/* ---------- 6. FAQ ---------- */}
+      <section className="py-20 sm:py-24 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">FAQ</span>
@@ -684,7 +798,7 @@ export default function Home() {
                 a: 'Yes. The initial technical assessment and quotation are free, with no obligation to proceed.',
               },
             ].map((item, i) => (
-              <details key={i} className="group bg-white rounded-xl border border-slate-200 p-5 open:shadow-md transition-shadow">
+              <details key={i} className="group bg-slate-50 rounded-xl border border-slate-200 p-5 open:bg-white open:shadow-md transition-all">
                 <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-navy-900">
                   <span>{item.q}</span>
                   <svg
