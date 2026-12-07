@@ -1,8 +1,19 @@
 import { useState } from 'react';
 
 const projectsData = [
-{
+
+  {
   id: 1,
+  title: '450kW Solar Power System',
+  location: 'Iqra University, Islamabad',
+  category: 'solar',
+  badgeText: 'Solar & Net-Metering',
+  badgeClass: 'bg-blue-600 text-white',
+  image: '/assets/images/iqra-university.jpeg',
+  description: 'Large-scale 450kW solar power installation designed to deliver efficient renewable energy generation, reduce electricity costs, and support sustainable energy operations.'
+},
+{
+  id: 2,
   title: '10kW Hybrid Solar Power System',
   location: 'Ghauri Town, Phase 5, Islamabad',
   category: 'solar',
@@ -12,10 +23,31 @@ const projectsData = [
   description: 'Complete 10kW hybrid solar installation designed to provide reliable power generation, efficient energy management, and dependable backup power for residential use.'
 },
 
+{
+  id: 3,
+  title: '20kW Hybrid Solar Power System',
+  location: 'Sector I-8, Islamabad',
+  category: 'solar',
+  badgeText: 'Solar & Net-Metering',
+  badgeClass: 'bg-blue-600 text-white',
+  image: '/assets/images/i8-20kw.png',
+  description: 'Complete 20kW hybrid solar installation designed to provide reliable electricity generation, efficient energy management, and dependable backup power.'
+},
+{
+  id: 4,
+  title: '25kW Hybrid Solar Power System',
+  location: 'Sector I-8, Islamabad',
+  category: 'solar',
+  badgeText: 'Solar & Net-Metering',
+  badgeClass: 'bg-blue-600 text-white',
+  image: '/assets/images/i8-25kw.png',
+  description: 'Complete 25kW hybrid solar power solution designed to deliver efficient energy production, reliable backup power, and reduced dependence on grid electricity.'
+},
+
 
   {
     
-    id: 2,
+    id: 5,
     title: 'Enterprise Data Rack & Fiber Cabling',
     location: 'Blue Area, Islamabad',
     category: 'networking',
@@ -25,7 +57,7 @@ const projectsData = [
     description: '42U server cabinet dressing, Cat6A patch panels, fiber backbone termination, and dedicated UPS power distribution board.'
   },
   {
-    id: 3,
+    id: 6,
     title: '64-Camera IP Surveillance & Access Control',
     location: 'I-9 Industrial Area, Islamabad',
     category: 'security',
@@ -36,7 +68,7 @@ const projectsData = [
   },
 
   {
-    id: 5,
+    id: 7,
     title: 'Commercial Plaza Main LT Panel & ATS',
     location: 'G-11 Markaz, Islamabad',
     category: 'networking',
@@ -46,7 +78,7 @@ const projectsData = [
     description: 'Custom fabricated 400A main distribution board, automatic generator transfer switch, and complete mechanical conduit wiring.'
   },
   {
-    id: 6,
+    id: 8,
     title: 'Corporate Campus Fire Alarm & RFID Access',
     location: 'Bahria Town Phase 7, Rawalpindi',
     category: 'security',
@@ -56,7 +88,7 @@ const projectsData = [
     description: 'Multi-floor addressable smoke detection system integrated with magnetic door access controllers and emergency alarms.'
   },
   {
-    id: 7,
+    id: 9,
     title: 'Multi-Storey Commercial Plaza & RCC Framework',
     location: 'Gulberg Greens, Islamabad',
     category: 'civil',
