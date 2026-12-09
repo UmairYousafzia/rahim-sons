@@ -109,6 +109,99 @@ export default function Home() {
           </div>
         </div>
       </section>
+        {/* Featured Projects Showcase Section */}
+      <section className="py-20 sm:py-24 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Work</span>
+              <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
+                Recent Engineering Milestones
+              </h2>
+              <p className="text-slate-600 mt-2 text-base">A glimpse into our deployed commercial and residential projects.</p>
+            </div>
+            <Link
+              to="/projects"
+              className="inline-flex items-center gap-2 text-sm font-display font-bold text-blue-600 hover:text-blue-700"
+            >
+              <span>View All Projects</span>
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </Link>
+          </div>
+
+          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm group hover-lift">
+              <div className="h-52 overflow-hidden relative">
+                <img
+                  src="/assets/images/5gridpanel.jpg"
+                  alt="50kW Commercial Solar & Net Metering"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-navy-900/90 text-blue-400 text-xs font-semibold">
+                  Solar &amp; Net-Metering
+                </span>
+              </div>
+              <div className="p-5">
+                <h3 className="font-display font-bold text-base text-navy-900 line-clamp-1">50kW Commercial On-Grid System</h3>
+                <p className="text-xs text-slate-500 mt-1">E-11 Markaz, Islamabad • IESCO Green Meter Active</p>
+              </div>
+            </div>
+
+            <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm group hover-lift">
+              <div className="h-52 overflow-hidden relative">
+                <img
+                  src="/assets/images/construction.png"
+                  alt="Commercial Plaza Civil & Construction"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-navy-900/90 text-blue-400 text-xs font-semibold">
+                  Civil &amp; Construction
+                </span>
+              </div>
+              <div className="p-5">
+                <h3 className="font-display font-bold text-base text-navy-900 line-clamp-1">Multi-Storey Commercial Plaza</h3>
+                <p className="text-xs text-slate-500 mt-1">Gulberg Greens, Islamabad • Turnkey RCC Framework</p>
+              </div>
+            </div>
+
+            <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm group hover-lift">
+              <div className="h-52 overflow-hidden relative">
+                <img
+                  src="/assets/images/FiberBackbone.jpg"
+                  alt="Enterprise Fiber & Data Rack"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-navy-900/90 text-blue-400 text-xs font-semibold">
+                  Networking
+                </span>
+              </div>
+              <div className="p-5">
+                <h3 className="font-display font-bold text-base text-navy-900 line-clamp-1">Corporate Server Room &amp; Fiber</h3>
+                <p className="text-xs text-slate-500 mt-1">Blue Area, Islamabad • 120 Nodes Structured Cabling</p>
+              </div>
+            </div>
+
+            <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm group hover-lift">
+              <div className="h-52 overflow-hidden relative">
+                <img
+                  src="/assets/images/cameraa.jpg"
+                  alt="Industrial IP CCTV Surveillance"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-navy-900/90 text-blue-400 text-xs font-semibold">
+                  Security
+                </span>
+              </div>
+              <div className="p-5">
+                <h3 className="font-display font-bold text-base text-navy-900 line-clamp-1">64-Channel IP CCTV &amp; Access</h3>
+                <p className="text-xs text-slate-500 mt-1">I-9 Industrial Area, Islamabad • 24/7 Control Room</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Core Services Overview Section */}
       <section className="py-20 sm:py-24 bg-slate-50">
@@ -500,99 +593,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Featured Projects Showcase Section */}
-      <section className="py-20 sm:py-24 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div>
-              <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Work</span>
-              <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
-                Recent Engineering Milestones
-              </h2>
-              <p className="text-slate-600 mt-2 text-base">A glimpse into our deployed commercial and residential projects.</p>
-            </div>
-            <Link
-              to="/projects"
-              className="inline-flex items-center gap-2 text-sm font-display font-bold text-blue-600 hover:text-blue-700"
-            >
-              <span>View All Projects</span>
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </Link>
-          </div>
-
-          <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm group hover-lift">
-              <div className="h-52 overflow-hidden relative">
-                <img
-                  src="/assets/images/5gridpanel.jpg"
-                  alt="50kW Commercial Solar & Net Metering"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-navy-900/90 text-blue-400 text-xs font-semibold">
-                  Solar &amp; Net-Metering
-                </span>
-              </div>
-              <div className="p-5">
-                <h3 className="font-display font-bold text-base text-navy-900 line-clamp-1">50kW Commercial On-Grid System</h3>
-                <p className="text-xs text-slate-500 mt-1">E-11 Markaz, Islamabad • IESCO Green Meter Active</p>
-              </div>
-            </div>
-
-            <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm group hover-lift">
-              <div className="h-52 overflow-hidden relative">
-                <img
-                  src="/assets/images/construction.png"
-                  alt="Commercial Plaza Civil & Construction"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-navy-900/90 text-blue-400 text-xs font-semibold">
-                  Civil &amp; Construction
-                </span>
-              </div>
-              <div className="p-5">
-                <h3 className="font-display font-bold text-base text-navy-900 line-clamp-1">Multi-Storey Commercial Plaza</h3>
-                <p className="text-xs text-slate-500 mt-1">Gulberg Greens, Islamabad • Turnkey RCC Framework</p>
-              </div>
-            </div>
-
-            <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm group hover-lift">
-              <div className="h-52 overflow-hidden relative">
-                <img
-                  src="/assets/images/FiberBackbone.jpg"
-                  alt="Enterprise Fiber & Data Rack"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-navy-900/90 text-blue-400 text-xs font-semibold">
-                  Networking
-                </span>
-              </div>
-              <div className="p-5">
-                <h3 className="font-display font-bold text-base text-navy-900 line-clamp-1">Corporate Server Room &amp; Fiber</h3>
-                <p className="text-xs text-slate-500 mt-1">Blue Area, Islamabad • 120 Nodes Structured Cabling</p>
-              </div>
-            </div>
-
-            <div className="rounded-2xl overflow-hidden bg-white border border-slate-200 shadow-sm group hover-lift">
-              <div className="h-52 overflow-hidden relative">
-                <img
-                  src="/assets/images/cameraa.jpg"
-                  alt="Industrial IP CCTV Surveillance"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                />
-                <span className="absolute top-3 right-3 px-3 py-1 rounded-full bg-navy-900/90 text-blue-400 text-xs font-semibold">
-                  Security
-                </span>
-              </div>
-              <div className="p-5">
-                <h3 className="font-display font-bold text-base text-navy-900 line-clamp-1">64-Channel IP CCTV &amp; Access</h3>
-                <p className="text-xs text-slate-500 mt-1">I-9 Industrial Area, Islamabad • 24/7 Control Room</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+    
 
       {/* ---------- 4. Client Video Testimonials (Separate Category) ---------- */}
       {/* Place your videos in public/assets/videos/ — no poster/thumbnail used */}
@@ -613,7 +614,7 @@ export default function Home() {
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-7">
             {[
               {
-                src: '/assets/videos/dilshadabbasi.mp4',
+                src: '/assets/videos/cleint.mp4',
                 name: ' Mr. Dilshad abbasi',
                 service: 'Solar & Net-Metering System',
                 location: 'Ghouri town, phase 5, islamabad',
@@ -678,39 +679,47 @@ export default function Home() {
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              {
-                quote: 'Excellent service! The staff at Rahim and Sons Enterprises were very helpful and knowledgeable. They made the whole process easy and stress-free.',
-                name: 'Saliheen Khalid',
-              },
-              {
-                quote: 'I recently had the pleasure of installing solar panels with Rahim and Sons Enterprises and I couldnt be happier with the experience! Their team was professional, knowledgeable, and courteous from start to finish.',
-                name: 'Hamza Jamal',
-              },
-              {
-                quote: 'Very Responsible team . Very quick installation . Eng Talha Umair Khan is very Profesional and knows his work very well . They have a proactive approach . I am very satisfied with their services . And are highly recommended.',
-                name: 'Irfan Zahid',
-              },
-              {
-                quote: 'We had a 10kW solar system installed by Rahim & Sons Enterprises with a green meter, and we are blessed with amazing results, now paying zero electricity bills to WAPDA! Excellent installation, professional team, and outstanding post-installation services. Highly recommended!',
-                name: 'Dr Ayesha Khan',
-              },
-              {
-                quote: 'Great experience with Rahim & Sons Enterprises! Professional team, smooth installation, and excellent customer support. Truly satisfied with their solar services!',
-                name: 'Mahnoor Pervez',
-              },
-              {
-                quote: 'Rahim & Sons provided excellent solar installation services. Their team was cooperative, skilled, and delivered quality work. Very satisfied with their service!',
-                name: 'Ali Murtaza Hashmi',
-              },
-              {
-                quote: 'Highly professional team with reliable solar solutions. The installation was completed perfectly, and their customer support was impressive. Definitely recommended!',
-                name: 'Mubasshir Ahmed',
-              },
-              {
-                quote: 'Very satisfied with Rahim & Sons Enterprises! Excellent workmanship, timely installation, and a friendly team. They truly deliver quality solar solutions at their best. Highly recommended!',
-                name: 'Muhammad Tariq',
-              },
-            ].map((t, i) => {
+  {
+    quote: 'Excellent service! The staff at Rahim and Sons Enterprises were very helpful and knowledgeable. They made the whole process easy and stress-free.',
+    name: 'Saliheen Khalid',
+    url: 'https://www.google.com/maps/contrib/115582725131968780939/reviews?hl=en-GB',
+  },
+  {
+    quote: 'I recently had the pleasure of installing solar panels with Rahim and Sons Enterprises and I couldnt be happier with the experience! Their team was professional, knowledgeable, and courteous from start to finish.',
+    name: 'Hamza Jamal',
+    url: 'https://www.google.com/maps/contrib/109051868812652201622/reviews?hl=en-GB',
+  },
+  {
+    quote: 'Very Responsible team . Very quick installation . Eng Talha Umair Khan is very Profesional and knows his work very well . They have a proactive approach . I am very satisfied with their services . And are highly recommended.',
+    name: 'Irfan Zahid',
+    url: 'https://www.google.com/maps/contrib/104874427455912356505/reviews?hl=en-GB',
+  },
+  {
+    quote: 'We had a 10kW solar system installed by Rahim & Sons Enterprises with a green meter, and we are blessed with amazing results, now paying zero electricity bills to WAPDA! Excellent installation, professional team, and outstanding post-installation services. Highly recommended!',
+    name: 'Dr Ayesha Khan',
+    url: 'https://www.google.com/maps/contrib/111610158499262505709/reviews?hl=en-GB',
+  },
+  {
+    quote: 'Great experience with Rahim & Sons Enterprises! Professional team, smooth installation, and excellent customer support. Truly satisfied with their solar services!',
+    name: 'Mahnoor Pervez',
+    url: 'https://www.google.com/maps/contrib/111610158499262505709/reviews?hl=en-GB', // ⚠️ duplicate - sahi link se replace karein
+  },
+  {
+    quote: 'Rahim & Sons provided excellent solar installation services. Their team was cooperative, skilled, and delivered quality work. Very satisfied with their service!',
+    name: 'Ali Murtaza Hashmi',
+    url: 'https://www.google.com/maps/contrib/114805814203899951378/reviews?hl=en-GB',
+  },
+  {
+    quote: 'Highly professional team with reliable solar solutions. The installation was completed perfectly, and their customer support was impressive. Definitely recommended!',
+    name: 'Mubasshir Ahmed',
+    url: 'https://www.google.com/maps/contrib/111444220806815477640/reviews?hl=en-GB',
+  },
+  {
+    quote: 'Very satisfied with Rahim & Sons Enterprises! Excellent workmanship, timely installation, and a friendly team. They truly deliver quality solar solutions at their best. Highly recommended!',
+    name: 'Muhammad Tariq',
+    url: 'https://www.google.com/maps/contrib/104372925821987052841/reviews?hl=en-GB',
+  },
+].map((t, i) => {
               const words = t.name.trim().split(/\s+/);
               const initials = words.length >= 2
                 ? `${words[0][0]}${words[words.length - 1][0]}`.toUpperCase()
@@ -744,20 +753,38 @@ export default function Home() {
                   </blockquote>
 
                   {/* Author footer */}
-                  <figcaption className="mt-5 pt-4 border-t border-slate-100 flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-600 to-navy-900 text-white font-display font-bold text-xs flex items-center justify-center shrink-0 shadow-sm">
-                      {initials}
-                    </div>
-                    <div className="min-w-0">
-                      <div className="font-display font-bold text-navy-900 text-sm truncate">{t.name}</div>
-                      <div className="flex items-center gap-1 text-[11px] text-slate-500 mt-0.5">
-                        <svg className="w-3.5 h-3.5 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                          <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-                        </svg>
-                        <span>Verified Google Review</span>
-                      </div>
-                    </div>
-                  </figcaption>
+               <figcaption className="mt-5 pt-4 border-t border-slate-100 flex items-center gap-3">
+  <a
+    href={t.url}
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label={`View ${t.name}'s Google review profile`}
+    className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-600 to-navy-900 text-white font-display font-bold text-xs flex items-center justify-center shrink-0 shadow-sm"
+  >
+    {initials}
+  </a>
+  <div className="min-w-0">
+    <a
+      href={t.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="block font-display font-bold text-navy-900 text-sm truncate hover:text-blue-600 transition-colors"
+    >
+      {t.name}
+    </a>
+    <a
+      href={t.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="flex items-center gap-1 text-[11px] text-slate-500 mt-0.5 hover:text-blue-600 transition-colors"
+    >
+      <svg className="w-3.5 h-3.5 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+        <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
+      </svg>
+      <span>Verified Google Review</span>
+    </a>
+  </div>
+</figcaption>
                 </figure>
               );
             })}
