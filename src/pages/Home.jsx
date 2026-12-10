@@ -27,33 +27,29 @@ export default function Home() {
 
               <h1 className="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-tight">
                 Rahim &amp; Sons Enterprises
-                <span className="block text-blue-400 mt-2 text-2xl sm:text-4xl lg:text-[42px] font-bold">
-                  Civil, Electrical &amp; Mechanical Solutions Provider
-                </span>
               </h1>
 
-              {/* Officially Licensed & Certified Showcase Badges with Company Name */}
-              <div className="pt-1">
-                <span className="inline-flex items-center gap-2 text-xs font-display font-bold uppercase tracking-widest text-blue-300 mb-3">
-                  <span className="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
-                  Officially Licensed &amp; Certified
-                </span>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="flex flex-wrap items-center gap-x-3.5 gap-y-2.5">
+                <p className="font-display text-blue-400 text-xl sm:text-2xl xl:text-[30px] font-bold leading-snug">
+                  Civil, Electrical &amp; Mechanical Solutions Provider
+                </p>
+
+                {/* Compact Licensed & Certified Badges inline after Provider */}
+                <div className="inline-flex flex-wrap items-center gap-2">
                   {[
-                    { src: '/assets/images/1.png', alt: 'PPIB Licensed', delay: '0s' },
-                    { src: '/assets/images/2.png', alt: 'PEC Licensed', delay: '0.8s' },
-                    { src: '/assets/images/3.png', alt: 'ISO 9001:2015 Certified', delay: '1.6s' },
+                    { src: '/assets/images/1.png', alt: 'PPIB Licensed' },
+                    { src: '/assets/images/2.png', alt: 'PEC Licensed' },
+                    { src: '/assets/images/3.png', alt: 'ISO 9001:2015 Certified' },
                   ].map((badge) => (
                     <div
                       key={badge.alt}
                       title={badge.alt}
-                      style={{ animationDelay: badge.delay }}
-                      className="badge-float group h-20 sm:h-24 px-4 py-3 rounded-2xl bg-white/95 backdrop-blur-md border border-white/40 shadow-xl hover:shadow-2xl hover:shadow-blue-500/25 hover:scale-105 transition-all duration-300 flex items-center justify-center"
+                      className="h-9 sm:h-10 px-2 py-1 rounded-lg bg-blue-50 border border-blue-200/80 shadow-sm flex items-center justify-center"
                     >
                       <img
                         src={badge.src}
                         alt={badge.alt}
-                        className="h-full w-auto max-w-full object-contain"
+                        className="h-full w-auto object-contain"
                       />
                     </div>
                   ))}
@@ -138,7 +134,7 @@ export default function Home() {
         </div>
       </section>
         {/* Featured Projects Showcase Section */}
-      <section className="py-20 sm:py-24 bg-slate-50">
+      <section className="py-20 sm:py-24 bg-blue-50/70 border-b border-blue-100">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
@@ -232,7 +228,7 @@ export default function Home() {
       </section>
 
       {/* Core Services Overview Section */}
-      <section className="py-20 sm:py-24 bg-slate-50">
+      <section className="py-20 sm:py-24 bg-white">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">What We Do</span>
@@ -422,7 +418,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 bg-white border-y border-slate-200">
+      <section className="py-16 bg-blue-50/70 border-y border-blue-100">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-5">
@@ -444,15 +440,15 @@ export default function Home() {
             </div>
 
             <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-5">
-              <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover-lift">
+              <div className="p-6 rounded-2xl bg-white border border-blue-100 shadow-sm hover-lift">
                 <div className="font-display font-extrabold text-3xl text-blue-600">Up to 90%</div>
                 <p className="text-sm text-slate-600 mt-2 leading-relaxed">Reduction in monthly electricity bills, depending on system size and usage.</p>
               </div>
-              <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover-lift">
+              <div className="p-6 rounded-2xl bg-white border border-blue-100 shadow-sm hover-lift">
                 <div className="font-display font-extrabold text-3xl text-blue-600">3–4 Years</div>
                 <p className="text-sm text-slate-600 mt-2 leading-relaxed">Typical payback period for on-grid systems at current tariffs.</p>
               </div>
-              <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover-lift">
+              <div className="p-6 rounded-2xl bg-white border border-blue-100 shadow-sm hover-lift">
                 <div className="font-display font-extrabold text-3xl text-blue-600">25 Years</div>
                 <p className="text-sm text-slate-600 mt-2 leading-relaxed">Panel performance warranty on Tier-1 modules.</p>
               </div>
@@ -501,7 +497,7 @@ export default function Home() {
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+                <div className="p-4 rounded-xl bg-blue-50/60 border border-blue-100">
                   <h4 className="font-display font-bold text-navy-900 text-base flex items-center gap-2">
                     <span className="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
                     Tier-1 Materials & Equipment
@@ -511,7 +507,7 @@ export default function Home() {
                   </p>
                 </div>
 
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+                <div className="p-4 rounded-xl bg-blue-50/60 border border-blue-100">
                   <h4 className="font-display font-bold text-navy-900 text-base flex items-center gap-2">
                     <span className="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
                     Fast Net-Metering
@@ -521,7 +517,7 @@ export default function Home() {
                   </p>
                 </div>
 
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+                <div className="p-4 rounded-xl bg-blue-50/60 border border-blue-100">
                   <h4 className="font-display font-bold text-navy-900 text-base flex items-center gap-2">
                     <span className="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
                     Turnkey Delivery
@@ -531,7 +527,7 @@ export default function Home() {
                   </p>
                 </div>
 
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/70">
+                <div className="p-4 rounded-xl bg-blue-50/60 border border-blue-100">
                   <h4 className="font-display font-bold text-navy-900 text-base flex items-center gap-2">
                     <span className="w-2.5 h-2.5 rounded-full bg-blue-500"></span>
                     24/7 Support SLA
@@ -546,7 +542,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 sm:py-24 bg-slate-50">
+      <section className="py-20 sm:py-24 bg-blue-50/70 border-t border-blue-100">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">How It Works</span>
@@ -679,7 +675,7 @@ export default function Home() {
       </section>
 
       {/* ---------- 5. Google Reviews ---------- */}
-      <section className="py-20 sm:py-24 bg-slate-50 border-y border-slate-200/70">
+      <section className="py-20 sm:py-24 bg-blue-50/70 border-y border-blue-100">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm mb-3">
@@ -853,7 +849,7 @@ export default function Home() {
                 a: 'Yes. The initial technical assessment and quotation are free, with no obligation to proceed.',
               },
             ].map((item, i) => (
-              <details key={i} className="group bg-slate-50 rounded-xl border border-slate-200 p-5 open:bg-white open:shadow-md transition-all">
+              <details key={i} className="group bg-blue-50/60 rounded-xl border border-blue-100 p-5 open:bg-white open:shadow-md transition-all">
                 <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-navy-900">
                   <span>{item.q}</span>
                   <svg

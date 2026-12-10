@@ -131,34 +131,3 @@ html.js-ready .reveal:not(.active) {
 .pulse-glow {
   animation: pulseGlow 2.5s infinite ease-in-out;
 }
-
-/* Certification Badge Floating Movement */
-@keyframes badgeFloat {
-  0%, 100% {
-    transform: translateY(0px) translateX(0px);
-  }
-  25% {
-    transform: translateY(-7px) translateX(3px);
-  }
-  50% {
-    transform: translateY(-2px) translateX(0px);
-  }
-  75% {
-    transform: translateY(5px) translateX(-3px);
-  }
-}
-
-.badge-float {
-  animation: badgeFloat 5s ease-in-out infinite;
-  will-change: transform;
-}
-
-.badge-float:hover {
-  animation-play-state: paused;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .badge-float {
-    animation: none;
-  }
-}
