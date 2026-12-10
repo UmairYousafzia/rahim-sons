@@ -113,7 +113,7 @@ export default function Projects() {
       {/* Page Header Banner */}
       <section className="bg-navy-900 text-white py-16 sm:py-20 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <span className="text-blue-400 font-display font-bold text-xs uppercase tracking-widest">Our Portfolio</span>
           <h1 className="font-display font-extrabold text-3xl sm:text-5xl mt-2">Engineering Projects &amp; Case Studies</h1>
           <p className="text-slate-300 mt-3 max-w-2xl text-base sm:text-lg">
@@ -125,7 +125,7 @@ export default function Projects() {
 
       {/* Projects Filter & Grid Section */}
       <section className="py-16 sm:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           {/* Category Filter Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-3 mb-12">
             <button

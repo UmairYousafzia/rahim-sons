@@ -6,7 +6,7 @@ export default function NetMetering() {
       {/* Page Header Banner */}
       <section className="bg-navy-900 text-white py-16 sm:py-20 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-xs text-slate-400 mb-4" aria-label="Breadcrumb">
             <Link to="/" className="hover:text-blue-400 transition-colors">Home</Link>
@@ -50,7 +50,7 @@ export default function NetMetering() {
 
       {/* How Net-Metering Works */}
       <section className="py-20 sm:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-6">
               <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">
@@ -128,8 +128,8 @@ export default function NetMetering() {
 
       {/* Eligibility Checklist Section */}
       <section className="py-20 bg-slate-50 border-t border-slate-200/80">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-12">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+          <div className="text-center mb-12">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Requirements</span>
             <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
               Net-Metering Eligibility Checklist
@@ -199,7 +199,7 @@ export default function NetMetering() {
       {/* Call to Action Banner */}
       <section className="bg-navy-900 py-16 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="text-center lg:text-left max-w-2xl">
             <h2 className="font-display font-extrabold text-2xl sm:text-4xl text-white">
               Start Exporting Units to IESCO Grid Today

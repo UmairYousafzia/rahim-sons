@@ -6,7 +6,7 @@ export default function NetworkingSolutions() {
       {/* Page Header Banner */}
       <section className="bg-navy-900 text-white py-16 sm:py-20 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-xs text-slate-400 mb-4" aria-label="Breadcrumb">
             <Link to="/" className="hover:text-blue-400 transition-colors">Home</Link>
@@ -101,8 +101,8 @@ export default function NetworkingSolutions() {
 
       {/* Core Networking & E&M Capabilities Grid */}
       <section className="py-16 sm:py-20 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto mb-14">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+          <div className="text-center mb-14">
             <span className="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
               Engineering Scope
             </span>
@@ -308,7 +308,7 @@ export default function NetworkingSolutions() {
       {/* Call to Action Banner */}
       <section className="bg-navy-900 py-16 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="text-center lg:text-left max-w-2xl">
             <h2 className="font-display font-extrabold text-2xl sm:text-4xl text-white">
               Optimize Your IT Connectivity &amp; Electrical Distribution

@@ -5,7 +5,7 @@ export default function About() {
       {/* Page Header Banner */}
       <section className="bg-navy-900 text-white py-16 sm:py-20 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <span className="text-blue-400 font-display font-bold text-xs uppercase tracking-widest">Company Profile</span>
           <h1 className="font-display font-extrabold text-3xl sm:text-5xl mt-2">About Rahim &amp; Sons Enterprises</h1>
           <p className="text-slate-300 mt-3 max-w-2xl text-base sm:text-lg">
@@ -17,7 +17,7 @@ export default function About() {
 
       {/* Company Story & Mission */}
       <section className="py-16 sm:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-5">
               <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Who We Are</span>
@@ -69,7 +69,7 @@ export default function About() {
 
           {/* Core Values Grid */}
           <div className="mt-20 pt-16 border-t border-slate-200">
-            <div className="text-center max-w-2xl mx-auto">
+            <div className="text-center">
               <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Pillars</span>
               <h2 className="font-display font-extrabold text-3xl text-navy-900 mt-2">Core Engineering Standards</h2>
             </div>
@@ -115,7 +115,7 @@ export default function About() {
       {/* ---------- 1. Company Stats Strip ---------- */}
       <section className="bg-navy-900 py-14 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
           <div>
             <div className="font-display font-extrabold text-3xl sm:text-4xl text-blue-400">350+</div>
             <div className="text-sm text-slate-300 mt-1">Projects Completed</div>
@@ -138,8 +138,8 @@ export default function About() {
 
       {/* ---------- 2. Areas of Expertise ---------- */}
       <section className="py-16 sm:py-24 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+          <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Expertise</span>
             <h2 className="font-display font-extrabold text-3xl text-navy-900 mt-2">
               One Company for Power, Security &amp; Connectivity
@@ -192,7 +192,7 @@ export default function About() {
 
       {/* ---------- 3. Our Journey (EDIT: replace years and milestones with real ones) ---------- */}
       <section className="py-16 sm:py-24 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Journey</span>
             <h2 className="font-display font-extrabold text-3xl text-navy-900 mt-2">How We Grew</h2>
@@ -219,7 +219,7 @@ export default function About() {
 
       {/* ---------- 4. Compliance & Equipment Standards ---------- */}
       <section className="py-16 sm:py-24 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5 space-y-4">
               <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Standards &amp; Quality</span>
@@ -257,8 +257,8 @@ export default function About() {
 
       {/* ---------- 5. Team (EDIT: replace names, roles, and add real photos if available) ---------- */}
       <section className="py-16 sm:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+          <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Team</span>
             <h2 className="font-display font-extrabold text-3xl text-navy-900 mt-2">The People Behind Your Project</h2>
             <p className="text-slate-600 mt-3 text-sm sm:text-base">
@@ -273,8 +273,8 @@ export default function About() {
               { name: 'Name Here', role: 'Solar & Net-Metering Manager' },
               { name: 'Name Here', role: 'IT & Security Systems Lead' },
             ].map((p, i) => (
-              <div key={i} className="text-center p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover-lift">
-                <div className="w-20 h-20 mx-auto rounded-full bg-navy-900 text-blue-400 flex items-center justify-center font-display font-extrabold text-xl">
+              <div key={i} className="text-center p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover-lift flex flex-col items-center">
+                <div className="w-20 h-20 rounded-full bg-navy-900 text-blue-400 flex items-center justify-center font-display font-extrabold text-xl">
                   {p.name.charAt(0)}
                 </div>
                 <h3 className="font-display font-bold text-base text-navy-900 mt-4">{p.name}</h3>
@@ -289,7 +289,7 @@ export default function About() {
       {/* ---------- 6. Call To Action ---------- */}
       <section className="bg-navy-900 py-16 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="text-center lg:text-left max-w-2xl">
             <h2 className="font-display font-extrabold text-2xl sm:text-3xl text-white">
               Planning a Project? Talk to Our Engineers.

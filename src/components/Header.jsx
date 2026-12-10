@@ -26,7 +26,7 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm transition-all">
       {/* Top Info Bar */}
       <div className="bg-navy-900 text-slate-200 text-xs py-2 px-4 sm:px-6 lg:px-8 border-b border-navy-800">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14 flex flex-col sm:flex-row justify-between items-center gap-2">
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-1">
             <a href="tel:03335569953" className="inline-flex items-center gap-1.5 hover:text-blue-400 transition-colors">
               <svg className="w-3.5 h-3.5 text-blue-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -67,9 +67,9 @@ export default function Header() {
       </div>
 
       {/* Main Navbar */}
-      <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between" aria-label="Main Navigation">
+      <nav className="w-full px-4 sm:px-6 lg:px-10 xl:px-14 h-20 flex items-center justify-between gap-3" aria-label="Main Navigation">
         {/* Brand Logo */}
-        <Link to="/" className="flex items-center gap-3 group focus:outline-none">
+        <Link to="/" className="flex items-center gap-3 group focus:outline-none shrink-0">
           <div className="w-11 h-11 rounded-xl flex items-center justify-center text-blue-500 shadow-md group-hover:bg-blue-600 group-hover:text-white transition-all duration-300 overflow-hidden p-1">
             <img
               src="/download.jpg"
@@ -93,7 +93,7 @@ export default function Header() {
         </Link>
 
         {/* Desktop Menu Links with Dropdown */}
-        <div className="hidden md:flex items-center space-x-8">
+        <div className="hidden md:flex items-center md:space-x-6 lg:space-x-4 xl:space-x-7 whitespace-nowrap">
           <NavLink
             to="/"
             end
@@ -238,7 +238,7 @@ export default function Header() {
         <div className="hidden md:flex items-center gap-3">
           <Link
             to="/contact"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-display font-bold text-sm shadow-sm hover:shadow-md transition-all transform hover:-translate-y-0.5"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-display font-bold text-sm shadow-sm hover:shadow-md transition-all transform hover:-translate-y-0.5 whitespace-nowrap"
           >
             <span>Get a Free Quote</span>
             <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2.2" viewBox="0 0 24 24">

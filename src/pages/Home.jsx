@@ -16,23 +16,51 @@ export default function Home() {
           <div className="absolute inset-0 bg-engineering-grid opacity-40"></div>
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14 py-14 sm:py-20 lg:py-20">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Hero Text Content */}
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-600/20 border border-blue-400/30 text-blue-200 text-xs font-semibold uppercase tracking-wider">
                 <span className="w-2 h-2 rounded-full bg-blue-400 animate-ping"></span>
-                <span>Trusted Engineering & Construction Partner in Islamabad & Nationwide</span>
+                <span>Trusted Engineering &amp; Construction Partner in Islamabad &amp; Nationwide</span>
               </div>
 
               <h1 className="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl tracking-tight leading-tight">
-                Rahim & Sons Enterprises
+                Rahim &amp; Sons Enterprises
                 <span className="block text-blue-400 mt-2 text-2xl sm:text-4xl lg:text-[42px] font-bold">
-                  Civil, Electrical & Mechanical Solutions Provider
+                  Civil, Electrical &amp; Mechanical Solutions Provider
                 </span>
               </h1>
 
-              <p className="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+              {/* Officially Licensed & Certified Showcase Badges with Company Name */}
+              <div className="pt-1">
+                <span className="inline-flex items-center gap-2 text-xs font-display font-bold uppercase tracking-widest text-blue-300 mb-3">
+                  <span className="w-2 h-2 rounded-full bg-blue-400 animate-pulse"></span>
+                  Officially Licensed &amp; Certified
+                </span>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  {[
+                    { src: '/assets/images/1.png', alt: 'PPIB Licensed', delay: '0s' },
+                    { src: '/assets/images/2.png', alt: 'PEC Licensed', delay: '0.8s' },
+                    { src: '/assets/images/3.png', alt: 'ISO 9001:2015 Certified', delay: '1.6s' },
+                  ].map((badge) => (
+                    <div
+                      key={badge.alt}
+                      title={badge.alt}
+                      style={{ animationDelay: badge.delay }}
+                      className="badge-float group h-20 sm:h-24 px-4 py-3 rounded-2xl bg-white/95 backdrop-blur-md border border-white/40 shadow-xl hover:shadow-2xl hover:shadow-blue-500/25 hover:scale-105 transition-all duration-300 flex items-center justify-center"
+                    >
+                      <img
+                        src={badge.src}
+                        alt={badge.alt}
+                        className="h-full w-auto max-w-full object-contain"
+                      />
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <p className="text-slate-300 text-base sm:text-lg leading-relaxed">
                 Delivering turnkey Civil & Construction Works, clean energy Solar Systems, NEPRA-certified
                 Net-Metering, intelligent IP Security Surveillance, and high-speed Enterprise Networking infrastructure
                 for residential, commercial, and industrial clients.
@@ -58,7 +86,7 @@ export default function Home() {
               </div>
 
               {/* Quick Trust Badges */}
-              <div className="pt-6 grid grid-cols-3 gap-4 border-t border-white/10 max-w-xl">
+              <div className="pt-6 grid grid-cols-3 gap-4 border-t border-white/10">
                 <div>
                   <div className="font-display font-extrabold text-2xl sm:text-3xl text-blue-400">350+</div>
                   <div className="text-xs sm:text-sm text-slate-400 mt-0.5">Projects Completed</div>
@@ -111,7 +139,7 @@ export default function Home() {
       </section>
         {/* Featured Projects Showcase Section */}
       <section className="py-20 sm:py-24 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
               <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Work</span>
@@ -205,8 +233,8 @@ export default function Home() {
 
       {/* Core Services Overview Section */}
       <section className="py-20 sm:py-24 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+          <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">What We Do</span>
             <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
               Integrated Civil, Electrical, Mechanical & Smart Technology Solutions
@@ -395,7 +423,7 @@ export default function Home() {
       </section>
 
       <section className="py-16 bg-white border-y border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-5">
               <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Go Solar</span>
@@ -438,7 +466,7 @@ export default function Home() {
 
       {/* Why Choose Rahim & Sons Section */}
       <section className="py-20 sm:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6">
               <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200">
@@ -519,8 +547,8 @@ export default function Home() {
       </section>
 
       <section className="py-20 sm:py-24 bg-slate-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+          <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">How It Works</span>
             <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
               From Site Survey to Commissioning in Four Steps
@@ -567,7 +595,7 @@ export default function Home() {
 
       <section className="py-20 sm:py-24 bg-navy-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="max-w-3xl">
             <span className="text-blue-400 font-display font-bold text-xs uppercase tracking-widest">Who We Serve</span>
             <h2 className="font-display font-extrabold text-3xl sm:text-4xl mt-2">
@@ -598,8 +626,8 @@ export default function Home() {
       {/* ---------- 4. Client Video Testimonials (Separate Category) ---------- */}
       {/* Place your videos in public/assets/videos/ — no poster/thumbnail used */}
       <section className="py-20 sm:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+          <div className="text-center">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-blue-600 border border-blue-100 font-display font-bold text-xs uppercase tracking-widest">
               Video Testimonials
             </span>
@@ -652,8 +680,8 @@ export default function Home() {
 
       {/* ---------- 5. Google Reviews ---------- */}
       <section className="py-20 sm:py-24 bg-slate-50 border-y border-slate-200/70">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-3xl mx-auto">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+          <div className="text-center">
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm mb-3">
               <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
                 <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
@@ -794,7 +822,7 @@ export default function Home() {
 
       {/* ---------- 6. FAQ ---------- */}
       <section className="py-20 sm:py-24 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">FAQ</span>
             <h2 className="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-2">
@@ -848,7 +876,7 @@ export default function Home() {
       {/* Call To Action Banner */}
       <section className="bg-navy-900 py-16 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="text-center lg:text-left max-w-2xl">
             <h2 className="font-display font-extrabold text-2xl sm:text-4xl text-white">
               Ready to Start Your Construction, Power, Security, or Network Project?

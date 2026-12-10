@@ -6,7 +6,7 @@ export default function Services() {
       {/* Page Header Banner */}
       <section className="bg-navy-900 text-white py-16 sm:py-20 relative overflow-hidden">
         <div className="absolute inset-0 bg-engineering-grid opacity-30"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="relative z-10 w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <span className="text-blue-400 font-display font-bold text-xs uppercase tracking-widest">Our Expertise</span>
           <h1 className="font-display font-extrabold text-3xl sm:text-5xl mt-2">Engineering & Technology Services</h1>
           <p className="text-slate-300 mt-3 max-w-2xl text-base sm:text-lg">
@@ -21,7 +21,7 @@ export default function Services() {
 
 
         {/* Service 1: Solar Systems */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
             <div className="lg:col-span-7 space-y-4 order-2 lg:order-1">
               <span className="inline-block px-3 py-1 rounded-full bg-blue-500/15 text-blue-700 font-display font-bold text-xs uppercase">
@@ -66,7 +66,7 @@ export default function Services() {
         </div>
 
         {/* Service 2: Net-Metering */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
             <div className="lg:col-span-5">
               <img
@@ -111,7 +111,7 @@ export default function Services() {
         </div>
 
         {/* Service 3: Security Solutions */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
             <div className="lg:col-span-7 space-y-4 order-2 lg:order-1">
               <span className="inline-block px-3 py-1 rounded-full bg-blue-500/15 text-blue-700 font-display font-bold text-xs uppercase">
@@ -156,7 +156,7 @@ export default function Services() {
         </div>
 
         {/* Service 4: Networking & Electrical/Mechanical Works */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
             <div className="lg:col-span-5">
               <img
@@ -201,7 +201,7 @@ export default function Services() {
         </div>
 
         {/* Service 5: Civil & Construction Works */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
             <div className="lg:col-span-5">
               <img
