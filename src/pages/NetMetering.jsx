@@ -49,7 +49,7 @@ export default function NetMetering() {
       </section>
 
       {/* How Net-Metering Works */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-6">
@@ -70,7 +70,7 @@ export default function NetMetering() {
               </p>
 
               <div className="space-y-3 pt-2">
-                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-blue-100/70 border border-blue-200">
                   <div className="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                     1
                   </div>
@@ -79,7 +79,7 @@ export default function NetMetering() {
                     <p className="text-xs text-slate-500 mt-0.5">Dossier preparation, bill history analysis, and DISCO load sanctioning.</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-blue-100/70 border border-blue-200">
                   <div className="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                     2
                   </div>
@@ -88,7 +88,7 @@ export default function NetMetering() {
                     <p className="text-xs text-slate-500 mt-0.5">Chemical earthing bores with certified test reports (&lt; 2 Ohms resistance).</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-blue-100/70 border border-blue-200">
                   <div className="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                     3
                   </div>
@@ -97,7 +97,7 @@ export default function NetMetering() {
                     <p className="text-xs text-slate-500 mt-0.5">Official generation license issuance and IESCO agreement signing.</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                <div className="flex items-start gap-3 p-3.5 rounded-xl bg-blue-100/70 border border-blue-200">
                   <div className="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">
                     4
                   </div>
@@ -127,7 +127,7 @@ export default function NetMetering() {
       </section>
 
       {/* Eligibility Checklist Section */}
-      <section className="py-20 bg-slate-50 border-t border-slate-200/80">
+      <section className="py-20 bg-blue-100/70 border-t border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center mb-12">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Requirements</span>
@@ -138,7 +138,7 @@ export default function NetMetering() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-base mb-4">
                 01
               </div>
@@ -147,7 +147,7 @@ export default function NetMetering() {
                 You must have an active 3-Phase electricity connection. If you have single-phase, we handle the 3-phase load extension conversion with IESCO.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-base mb-4">
                 02
               </div>
@@ -156,7 +156,7 @@ export default function NetMetering() {
                 Solar system size (kW) can be installed up to 1.5x of your sanctioned load. If load extension is required, we process it concurrently.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-base mb-4">
                 03
               </div>
@@ -165,7 +165,7 @@ export default function NetMetering() {
                 The solar inverter must be a PEC/NEPRA approved On-Grid or Hybrid 3-phase inverter with anti-islanding protection.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-base mb-4">
                 04
               </div>
@@ -174,7 +174,7 @@ export default function NetMetering() {
                 Separate AC and DC chemical earthing pits with resistance less than 2 ohms verified by certified earth-tester equipment.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-base mb-4">
                 05
               </div>
@@ -183,7 +183,7 @@ export default function NetMetering() {
                 Copy of property allotment letter / registry, CNIC of connection holder, and recent paid electricity bills with zero arrears.
               </p>
             </div>
-            <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center font-bold text-base mb-4">
                 06
               </div>

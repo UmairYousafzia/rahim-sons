@@ -48,7 +48,7 @@ export default function SolarSystems() {
       </section>
 
       {/* Detailed Solutions Overview */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-6">
@@ -69,25 +69,25 @@ export default function SolarSystems() {
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div className="p-4 rounded-xl bg-blue-100/70 border border-blue-200/80">
                   <h4 className="font-display font-bold text-navy-900 text-sm flex items-center gap-2">
                     <span className="text-blue-600 font-bold">✓</span> Tier-1 Bifacial Modules
                   </h4>
                   <p className="text-xs text-slate-500 mt-1">Up to 25% extra generation from rear reflected sunlight.</p>
                 </div>
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div className="p-4 rounded-xl bg-blue-100/70 border border-blue-200/80">
                   <h4 className="font-display font-bold text-navy-900 text-sm flex items-center gap-2">
                     <span className="text-blue-600 font-bold">✓</span> Smart Mobile App
                   </h4>
                   <p className="text-xs text-slate-500 mt-1">Live 24/7 monitoring of generation, export, and load.</p>
                 </div>
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div className="p-4 rounded-xl bg-blue-100/70 border border-blue-200/80">
                   <h4 className="font-display font-bold text-navy-900 text-sm flex items-center gap-2">
                     <span className="text-blue-600 font-bold">✓</span> Heavy Duty Galvanized Structure
                   </h4>
                   <p className="text-xs text-slate-500 mt-1">Hot-dip galvanized (14-gauge) frames built for 140km/h winds.</p>
                 </div>
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+                <div className="p-4 rounded-xl bg-blue-100/70 border border-blue-200/80">
                   <h4 className="font-display font-bold text-navy-900 text-sm flex items-center gap-2">
                     <span className="text-blue-600 font-bold">✓</span> Dual AC/DC Earthing
                   </h4>
@@ -114,7 +114,7 @@ export default function SolarSystems() {
       </section>
 
       {/* System Types Breakdown */}
-      <section className="py-20 bg-slate-50 border-t border-slate-200/80">
+      <section className="py-20 bg-blue-100/70 border-t border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Configuration Options</span>
@@ -206,7 +206,7 @@ export default function SolarSystems() {
       </section>
 
       {/* Capacities & Applications Table */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center mb-12">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Capacities &amp; Sizing</span>
@@ -215,7 +215,7 @@ export default function SolarSystems() {
             </h2>
           </div>
 
-          <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+          <div className="overflow-x-auto rounded-2xl border border-blue-200 shadow-sm bg-white">
             <table className="w-full text-left text-sm text-slate-600">
               <thead className="bg-navy-900 text-white font-display text-xs uppercase tracking-wider">
                 <tr>
@@ -227,7 +227,7 @@ export default function SolarSystems() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-200">
-                <tr className="hover:bg-slate-50 transition-colors">
+                <tr className="hover:bg-blue-50/70 transition-colors">
                   <td className="py-4 px-6 font-display font-bold text-navy-900">5kW – 7kW</td>
                   <td className="py-4 px-6">650 – 900 Units</td>
                   <td className="py-4 px-6">5 to 10 Marla Homes (1 AC + Fridge + Lights)</td>
@@ -238,7 +238,7 @@ export default function SolarSystems() {
                     </Link>
                   </td>
                 </tr>
-                <tr className="hover:bg-slate-50 transition-colors">
+                <tr className="hover:bg-blue-50/70 transition-colors">
                   <td className="py-4 px-6 font-display font-bold text-navy-900">10kW – 15kW</td>
                   <td className="py-4 px-6">1,300 – 1,950 Units</td>
                   <td className="py-4 px-6">1 Kanal Villa (2 to 4 Inverter ACs + Water Pump)</td>
@@ -249,7 +249,7 @@ export default function SolarSystems() {
                     </Link>
                   </td>
                 </tr>
-                <tr className="hover:bg-slate-50 transition-colors">
+                <tr className="hover:bg-blue-50/70 transition-colors">
                   <td className="py-4 px-6 font-display font-bold text-navy-900">20kW – 30kW</td>
                   <td className="py-4 px-6">2,600 – 3,900 Units</td>
                   <td className="py-4 px-6">2 Kanal Villas, Commercial Plazas &amp; Clinics</td>
@@ -260,7 +260,7 @@ export default function SolarSystems() {
                     </Link>
                   </td>
                 </tr>
-                <tr className="hover:bg-slate-50 transition-colors">
+                <tr className="hover:bg-blue-50/70 transition-colors">
                   <td className="py-4 px-6 font-display font-bold text-navy-900">50kW – 200kW+</td>
                   <td className="py-4 px-6">6,500 – 26,000+ Units</td>
                   <td className="py-4 px-6">Hospitals, Schools, Factories &amp; Industrial Units</td>

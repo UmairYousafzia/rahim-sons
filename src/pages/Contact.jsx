@@ -67,12 +67,12 @@ export default function Contact() {
       </section>
 
       {/* Contact & Map Section */}
-      <section className="py-16 sm:py-24 bg-slate-50">
+      <section className="py-16 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             {/* Direct Contact Information Cards */}
             <div className="lg:col-span-5 space-y-6">
-              <div className="bg-white p-7 rounded-2xl border border-slate-200 shadow-sm space-y-6">
+              <div className="bg-white p-7 rounded-2xl border border-blue-200/80 shadow-sm space-y-6">
                 <h2 className="font-display font-bold text-2xl text-navy-900">Head Office Details</h2>
                 <p className="text-sm text-slate-600">
                   Visit our office in E-11/3 Markaz, Islamabad or contact our engineering team directly via phone or
@@ -136,7 +136,7 @@ export default function Contact() {
               </div>
 
               {/* Embedded Location Map */}
-              <div className="bg-white p-3 rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+              <div className="bg-white p-3 rounded-2xl border border-blue-200/80 shadow-sm overflow-hidden">
                 <iframe
                   title="Rahim &amp; Sons Enterprises Location - E-11/3 Markaz Islamabad"
                   src="https://www.google.com/maps?q=Askaan+Center+E-11/3+Markaz+MPCHS+Islamabad&amp;output=embed"
@@ -149,7 +149,7 @@ export default function Contact() {
 
             {/* Interactive Quote & Inquiry Form */}
             <div className="lg:col-span-7">
-              <div className="bg-white p-7 sm:p-10 rounded-2xl border border-slate-200 shadow-sm">
+              <div className="bg-white p-7 sm:p-10 rounded-2xl border border-blue-200/80 shadow-sm">
                 <h2 className="font-display font-bold text-2xl text-navy-900">Request a Free Quote or Site Survey</h2>
                 <p className="text-sm text-slate-600 mt-1.5">
                   Fill out the form below and our project engineer will contact you within 2 business hours.

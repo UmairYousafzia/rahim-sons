@@ -16,7 +16,7 @@ export default function About() {
       </section>
 
       {/* Company Story & Mission */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-16 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-5">
@@ -38,7 +38,7 @@ export default function About() {
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
-                <div className="p-6 rounded-2xl bg-slate-50 border-l-4 border-blue-600">
+                <div className="p-6 rounded-2xl bg-blue-100/70 border-l-4 border-blue-600">
                   <h3 className="font-display font-bold text-lg text-navy-900">Our Mission</h3>
                   <p className="text-sm text-slate-600 mt-2 leading-relaxed">
                     To empower clients across Pakistan with cost-effective renewable solar energy, resilient
@@ -46,7 +46,7 @@ export default function About() {
                   </p>
                 </div>
 
-                <div className="p-6 rounded-2xl bg-slate-50 border-l-4 border-navy-900">
+                <div className="p-6 rounded-2xl bg-blue-100/70 border-l-4 border-navy-900">
                   <h3 className="font-display font-bold text-lg text-navy-900">Our Vision</h3>
                   <p className="text-sm text-slate-600 mt-2 leading-relaxed">
                     To be recognized as Pakistan's most reliable and innovative Electrical &amp; Mechanical Solutions
@@ -75,7 +75,7 @@ export default function About() {
             </div>
 
             <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover-lift">
+              <div className="p-7 rounded-2xl bg-white border border-blue-200/80 shadow-sm hover-lift">
                 <div className="w-12 h-12 rounded-xl bg-navy-900 text-blue-400 flex items-center justify-center font-display font-bold text-lg">
                   01
                 </div>
@@ -86,7 +86,7 @@ export default function About() {
                 </p>
               </div>
 
-              <div className="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover-lift">
+              <div className="p-7 rounded-2xl bg-white border border-blue-200/80 shadow-sm hover-lift">
                 <div className="w-12 h-12 rounded-xl bg-navy-900 text-blue-400 flex items-center justify-center font-display font-bold text-lg">
                   02
                 </div>
@@ -97,7 +97,7 @@ export default function About() {
                 </p>
               </div>
 
-              <div className="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 hover-lift">
+              <div className="p-7 rounded-2xl bg-white border border-blue-200/80 shadow-sm hover-lift">
                 <div className="w-12 h-12 rounded-xl bg-navy-900 text-blue-400 flex items-center justify-center font-display font-bold text-lg">
                   03
                 </div>
@@ -137,7 +137,7 @@ export default function About() {
 
 
       {/* ---------- 2. Areas of Expertise ---------- */}
-      <section className="py-16 sm:py-24 bg-slate-50">
+      <section className="py-16 sm:py-24 bg-blue-100/70 border-y border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Expertise</span>
@@ -191,7 +191,7 @@ export default function About() {
 
 
       {/* ---------- 3. Our Journey (EDIT: replace years and milestones with real ones) ---------- */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-16 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Journey</span>
@@ -218,7 +218,7 @@ export default function About() {
 
 
       {/* ---------- 4. Compliance & Equipment Standards ---------- */}
-      <section className="py-16 sm:py-24 bg-slate-50">
+      <section className="py-16 sm:py-24 bg-blue-100/70 border-y border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5 space-y-4">
@@ -256,7 +256,7 @@ export default function About() {
 
 
       {/* ---------- 5. Team (EDIT: replace names, roles, and add real photos if available) ---------- */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-16 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">Our Team</span>
@@ -273,7 +273,7 @@ export default function About() {
               { name: 'Name Here', role: 'Solar & Net-Metering Manager' },
               { name: 'Name Here', role: 'IT & Security Systems Lead' },
             ].map((p, i) => (
-              <div key={i} className="text-center p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover-lift flex flex-col items-center">
+              <div key={i} className="text-center p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm hover-lift flex flex-col items-center">
                 <div className="w-20 h-20 rounded-full bg-navy-900 text-blue-400 flex items-center justify-center font-display font-extrabold text-xl">
                   {p.name.charAt(0)}
                 </div>

@@ -100,7 +100,7 @@ export default function NetworkingSolutions() {
       </section>
 
       {/* Core Networking & E&M Capabilities Grid */}
-      <section className="py-16 sm:py-20 bg-slate-50">
+      <section className="py-16 sm:py-20 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center mb-14">
             <span className="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
@@ -117,7 +117,7 @@ export default function NetworkingSolutions() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Card 1 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -148,7 +148,7 @@ export default function NetworkingSolutions() {
             </div>
 
             {/* Card 2 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -179,7 +179,7 @@ export default function NetworkingSolutions() {
             </div>
 
             {/* Card 3 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -210,7 +210,7 @@ export default function NetworkingSolutions() {
             </div>
 
             {/* Card 4 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -241,7 +241,7 @@ export default function NetworkingSolutions() {
             </div>
 
             {/* Card 5 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -272,7 +272,7 @@ export default function NetworkingSolutions() {
             </div>
 
             {/* Card 6 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">

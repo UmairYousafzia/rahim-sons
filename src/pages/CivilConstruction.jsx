@@ -101,7 +101,7 @@ export default function CivilConstruction() {
       </section>
 
       {/* Core Construction Capabilities Grid */}
-      <section className="py-16 sm:py-20 bg-slate-50">
+      <section className="py-16 sm:py-20 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center mb-14">
             <span className="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
@@ -118,7 +118,7 @@ export default function CivilConstruction() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Card 1 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -149,7 +149,7 @@ export default function CivilConstruction() {
             </div>
 
             {/* Card 2 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -180,7 +180,7 @@ export default function CivilConstruction() {
             </div>
 
             {/* Card 3 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -211,7 +211,7 @@ export default function CivilConstruction() {
             </div>
 
             {/* Card 4 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -242,7 +242,7 @@ export default function CivilConstruction() {
             </div>
 
             {/* Card 5 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -272,7 +272,7 @@ export default function CivilConstruction() {
             </div>
 
             {/* Card 6 */}
-            <div className="bg-white rounded-2xl p-7 shadow-sm border border-slate-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
+            <div className="bg-white rounded-2xl p-7 shadow-sm border border-blue-200/80 hover:shadow-xl hover:border-blue-400 transition-all duration-300 flex flex-col justify-between">
               <div>
                 <div className="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-5">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -305,7 +305,7 @@ export default function CivilConstruction() {
       </section>
 
       {/* 6-Step Construction Methodology */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-blue-100/70 border-t border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center mb-16">
             <span className="text-xs font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
@@ -321,7 +321,7 @@ export default function CivilConstruction() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base mb-4 shadow">
                 01
               </div>
@@ -332,7 +332,7 @@ export default function CivilConstruction() {
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base mb-4 shadow">
                 02
               </div>
@@ -343,7 +343,7 @@ export default function CivilConstruction() {
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base mb-4 shadow">
                 03
               </div>
@@ -354,7 +354,7 @@ export default function CivilConstruction() {
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base mb-4 shadow">
                 04
               </div>
@@ -365,7 +365,7 @@ export default function CivilConstruction() {
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base mb-4 shadow">
                 05
               </div>
@@ -376,7 +376,7 @@ export default function CivilConstruction() {
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 shadow-sm">
+            <div className="p-6 rounded-2xl bg-white border border-blue-200/80 shadow-sm">
               <div className="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center font-bold text-base mb-4 shadow">
                 06
               </div>
@@ -391,7 +391,7 @@ export default function CivilConstruction() {
       </section>
 
       {/* Quality Commitment Section */}
-      <section className="py-16 sm:py-20 bg-slate-50 border-t border-slate-200">
+      <section className="py-16 sm:py-20 bg-blue-50 border-t border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6 space-y-6">

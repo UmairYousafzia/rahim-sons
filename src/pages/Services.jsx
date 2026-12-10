@@ -17,12 +17,12 @@ export default function Services() {
       </section>
 
       {/* Detailed Services Sections */}
-      <section className="py-16 sm:py-24 bg-white space-y-20">
+      <section className="py-16 sm:py-24 bg-blue-50 space-y-20">
 
 
         {/* Service 1: Solar Systems */}
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-blue-100/70 rounded-3xl p-6 sm:p-10 border border-blue-200/90 shadow-sm">
             <div className="lg:col-span-7 space-y-4 order-2 lg:order-1">
               <span className="inline-block px-3 py-1 rounded-full bg-blue-500/15 text-blue-700 font-display font-bold text-xs uppercase">
                 01. Renewable Energy
@@ -67,7 +67,7 @@ export default function Services() {
 
         {/* Service 2: Net-Metering */}
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-blue-100/70 rounded-3xl p-6 sm:p-10 border border-blue-200/90 shadow-sm">
             <div className="lg:col-span-5">
               <img
                 src="/assets/images/net metring.png"
@@ -112,7 +112,7 @@ export default function Services() {
 
         {/* Service 3: Security Solutions */}
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-blue-100/70 rounded-3xl p-6 sm:p-10 border border-blue-200/90 shadow-sm">
             <div className="lg:col-span-7 space-y-4 order-2 lg:order-1">
               <span className="inline-block px-3 py-1 rounded-full bg-blue-500/15 text-blue-700 font-display font-bold text-xs uppercase">
                 03. Smart Surveillance
@@ -157,7 +157,7 @@ export default function Services() {
 
         {/* Service 4: Networking & Electrical/Mechanical Works */}
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-blue-100/70 rounded-3xl p-6 sm:p-10 border border-blue-200/90 shadow-sm">
             <div className="lg:col-span-5">
               <img
                 src="/assets/images/networking.jpg"
@@ -202,7 +202,7 @@ export default function Services() {
 
         {/* Service 5: Civil & Construction Works */}
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center bg-blue-100/70 rounded-3xl p-6 sm:p-10 border border-blue-200/90 shadow-sm">
             <div className="lg:col-span-5">
               <img
                 src="/assets/images/construction.png"

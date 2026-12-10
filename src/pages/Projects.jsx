@@ -124,7 +124,7 @@ export default function Projects() {
       </section>
 
       {/* Projects Filter & Grid Section */}
-      <section className="py-16 sm:py-24 bg-white">
+      <section className="py-16 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           {/* Category Filter Buttons */}
           <div className="flex flex-wrap items-center justify-center gap-3 mb-12">
@@ -133,7 +133,7 @@ export default function Projects() {
               className={`px-5 py-2.5 rounded-xl text-sm font-display font-bold transition-all shadow-sm ${
                 activeCategory === 'all'
                   ? 'bg-navy-900 text-white'
-                  : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+                  : 'bg-white text-slate-700 hover:bg-blue-100 border border-blue-200'
               }`}
             >
               All Projects
@@ -143,7 +143,7 @@ export default function Projects() {
               className={`px-5 py-2.5 rounded-xl text-sm font-display font-bold transition-all ${
                 activeCategory === 'solar'
                   ? 'bg-navy-900 text-white'
-                  : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+                  : 'bg-white text-slate-700 hover:bg-blue-100 border border-blue-200'
               }`}
             >
               Solar &amp; Net-Metering
@@ -153,7 +153,7 @@ export default function Projects() {
               className={`px-5 py-2.5 rounded-xl text-sm font-display font-bold transition-all ${
                 activeCategory === 'security'
                   ? 'bg-navy-900 text-white'
-                  : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+                  : 'bg-white text-slate-700 hover:bg-blue-100 border border-blue-200'
               }`}
             >
               Security &amp; CCTV
@@ -163,7 +163,7 @@ export default function Projects() {
               className={`px-5 py-2.5 rounded-xl text-sm font-display font-bold transition-all ${
                 activeCategory === 'networking'
                   ? 'bg-navy-900 text-white'
-                  : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+                  : 'bg-white text-slate-700 hover:bg-blue-100 border border-blue-200'
               }`}
             >
               Networking &amp; E&amp;M
@@ -173,7 +173,7 @@ export default function Projects() {
               className={`px-5 py-2.5 rounded-xl text-sm font-display font-bold transition-all ${
                 activeCategory === 'civil'
                   ? 'bg-navy-900 text-white'
-                  : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+                  : 'bg-white text-slate-700 hover:bg-blue-100 border border-blue-200'
               }`}
             >
               Civil &amp; Construction
@@ -185,7 +185,7 @@ export default function Projects() {
             {filteredProjects.map((project) => (
               <div
                 key={project.id}
-                className="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-xl transition-all hover-lift"
+                className="bg-white rounded-2xl overflow-hidden border border-blue-200/80 shadow-sm hover:shadow-xl transition-all hover-lift"
               >
                 <div className="h-56 overflow-hidden relative">
                   <img

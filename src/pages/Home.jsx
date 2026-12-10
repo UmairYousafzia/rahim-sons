@@ -44,7 +44,7 @@ export default function Home() {
                     <div
                       key={badge.alt}
                       title={badge.alt}
-                      className="h-9 sm:h-10 px-2 py-1 rounded-lg bg-blue-50 border border-blue-200/80 shadow-sm flex items-center justify-center"
+                      className="h-9 sm:h-10 px-2 py-1 rounded-lg bg-blue-100 border border-blue-300/80 shadow-sm flex items-center justify-center"
                     >
                       <img
                         src={badge.src}
@@ -133,8 +133,8 @@ export default function Home() {
           </div>
         </div>
       </section>
-        {/* Featured Projects Showcase Section */}
-      <section className="py-20 sm:py-24 bg-blue-50/70 border-b border-blue-100">
+      {/* Featured Projects Showcase Section */}
+      <section className="py-20 sm:py-24 bg-blue-100/70 border-b border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
@@ -227,8 +227,83 @@ export default function Home() {
         </div>
       </section>
 
+
+      {/* ---------- CEO Message Section ---------- */}
+      {/* Photo: public/assets/images/ceo-talha-umair.jpg */}
+      <section className="py-20 sm:py-24 bg-blue-100/70 border-y border-blue-200 relative overflow-hidden">
+        <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            {/* CEO Photo */}
+            <div className="lg:col-span-5">
+              <div className="relative rounded-2xl overflow-hidden shadow-xl border border-slate-200 bg-navy-900">
+                <img
+                  src="/assets/images/ceo.jpeg"
+                  alt="Engineer Talha Umair, CEO of Rahim & Sons Enterprises"
+                  className="w-full h-[420px] sm:h-[500px] object-cover object-top"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+
+                <div className="absolute bottom-5 left-5 right-5 bg-navy-900/95 text-white p-5 rounded-xl border border-white/10 backdrop-blur-md border-l-4 border-l-green-400">
+                  <h3 className="font-display font-extrabold text-xl">Engineer Talha Umair</h3>
+                  <p className="text-sm text-slate-300 mt-0.5">Chief Executive Officer</p>
+                  <p className="text-sm text-blue-400 font-semibold">Rahim &amp; Sons Enterprises</p>
+                </div>
+              </div>
+            </div>
+
+            {/* CEO Message */}
+            <div className="lg:col-span-7 space-y-5">
+              <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">
+                A Message From Our CEO
+              </span>
+
+              <blockquote className="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy-900 leading-tight">
+                <span className="text-green-500">“</span>
+                The future of energy is renewable, and the time to embrace it is now.
+                <span className="text-green-500">”</span>
+              </blockquote>
+
+              <div className="space-y-4 text-slate-600 text-base leading-relaxed">
+                <p>
+                  Solar energy is no longer just an alternative; it is an important step towards energy
+                  independence, economic sustainability and a cleaner environment.
+                </p>
+                <p>
+                  At Rahim &amp; Sons Enterprises, we believe in empowering homes, businesses and industries
+                  through reliable solar energy solutions and green metering services.
+                </p>
+                <p>
+                  Our vision goes beyond installing solar panels. It is about creating awareness, encouraging
+                  sustainable choices and contributing to a smarter, energy-efficient Pakistan.
+                </p>
+              </div>
+
+              <div className="bg-navy-900 text-white rounded-xl border-l-4 border-green-400 px-6 py-4 font-display font-bold text-lg sm:text-xl">
+                Let’s invest in a brighter future – powered by <span className="text-yellow-300">clean energy.</span>
+              </div>
+
+              <p className="font-display font-bold text-navy-900 text-lg sm:text-xl">
+                Together, let’s make Pakistan greener and more energy independent.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-4 pt-2">
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-display font-bold text-sm transition-all"
+                >
+                  Get a Free Solar Quote
+                </Link>
+                <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-green-300 text-green-700 text-xs font-display font-bold uppercase tracking-wider">
+                  Clean Energy • Brighter Tomorrow
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Core Services Overview Section */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">What We Do</span>
@@ -418,7 +493,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 bg-blue-50/70 border-y border-blue-100">
+      <section className="py-16 bg-blue-100/70 border-y border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-5">
@@ -461,7 +536,7 @@ export default function Home() {
       </section>
 
       {/* Why Choose Rahim & Sons Section */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-6">
@@ -542,7 +617,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-20 sm:py-24 bg-blue-50/70 border-t border-blue-100">
+      <section className="py-20 sm:py-24 bg-blue-100/70 border-t border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">How It Works</span>
@@ -617,11 +692,11 @@ export default function Home() {
         </div>
       </section>
 
-    
+
 
       {/* ---------- 4. Client Video Testimonials (Separate Category) ---------- */}
       {/* Place your videos in public/assets/videos/ — no poster/thumbnail used */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 text-blue-600 border border-blue-100 font-display font-bold text-xs uppercase tracking-widest">
@@ -646,7 +721,7 @@ export default function Home() {
             ].map((videoItem, idx) => (
               <div
                 key={idx}
-                className="rounded-2xl bg-slate-50 border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl hover:border-blue-300 transition-all duration-300 hover-lift flex flex-col"
+                className="rounded-2xl bg-white border border-blue-200/80 overflow-hidden shadow-sm hover:shadow-xl hover:border-blue-400 transition-all duration-300 hover-lift flex flex-col"
               >
                 <div className="aspect-video bg-navy-950 w-full overflow-hidden">
                   <video
@@ -675,7 +750,7 @@ export default function Home() {
       </section>
 
       {/* ---------- 5. Google Reviews ---------- */}
-      <section className="py-20 sm:py-24 bg-blue-50/70 border-y border-blue-100">
+      <section className="py-20 sm:py-24 bg-blue-100/70 border-y border-blue-200">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-slate-200 shadow-sm mb-3">
@@ -703,47 +778,47 @@ export default function Home() {
 
           <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-  {
-    quote: 'Excellent service! The staff at Rahim and Sons Enterprises were very helpful and knowledgeable. They made the whole process easy and stress-free.',
-    name: 'Saliheen Khalid',
-    url: 'https://www.google.com/maps/contrib/115582725131968780939/reviews?hl=en-GB',
-  },
-  {
-    quote: 'I recently had the pleasure of installing solar panels with Rahim and Sons Enterprises and I couldnt be happier with the experience! Their team was professional, knowledgeable, and courteous from start to finish.',
-    name: 'Hamza Jamal',
-    url: 'https://www.google.com/maps/contrib/109051868812652201622/reviews?hl=en-GB',
-  },
-  {
-    quote: 'Very Responsible team . Very quick installation . Eng Talha Umair Khan is very Profesional and knows his work very well . They have a proactive approach . I am very satisfied with their services . And are highly recommended.',
-    name: 'Irfan Zahid',
-    url: 'https://www.google.com/maps/contrib/104874427455912356505/reviews?hl=en-GB',
-  },
-  {
-    quote: 'We had a 10kW solar system installed by Rahim & Sons Enterprises with a green meter, and we are blessed with amazing results, now paying zero electricity bills to WAPDA! Excellent installation, professional team, and outstanding post-installation services. Highly recommended!',
-    name: 'Dr Ayesha Khan',
-    url: 'https://www.google.com/maps/contrib/111610158499262505709/reviews?hl=en-GB',
-  },
-  {
-    quote: 'Great experience with Rahim & Sons Enterprises! Professional team, smooth installation, and excellent customer support. Truly satisfied with their solar services!',
-    name: 'Mahnoor Pervez',
-    url: 'https://www.google.com/maps/contrib/111610158499262505709/reviews?hl=en-GB', // ⚠️ duplicate - sahi link se replace karein
-  },
-  {
-    quote: 'Rahim & Sons provided excellent solar installation services. Their team was cooperative, skilled, and delivered quality work. Very satisfied with their service!',
-    name: 'Ali Murtaza Hashmi',
-    url: 'https://www.google.com/maps/contrib/114805814203899951378/reviews?hl=en-GB',
-  },
-  {
-    quote: 'Highly professional team with reliable solar solutions. The installation was completed perfectly, and their customer support was impressive. Definitely recommended!',
-    name: 'Mubasshir Ahmed',
-    url: 'https://www.google.com/maps/contrib/111444220806815477640/reviews?hl=en-GB',
-  },
-  {
-    quote: 'Very satisfied with Rahim & Sons Enterprises! Excellent workmanship, timely installation, and a friendly team. They truly deliver quality solar solutions at their best. Highly recommended!',
-    name: 'Muhammad Tariq',
-    url: 'https://www.google.com/maps/contrib/104372925821987052841/reviews?hl=en-GB',
-  },
-].map((t, i) => {
+              {
+                quote: 'Excellent service! The staff at Rahim and Sons Enterprises were very helpful and knowledgeable. They made the whole process easy and stress-free.',
+                name: 'Saliheen Khalid',
+                url: 'https://www.google.com/maps/contrib/115582725131968780939/reviews?hl=en-GB',
+              },
+              {
+                quote: 'I recently had the pleasure of installing solar panels with Rahim and Sons Enterprises and I couldnt be happier with the experience! Their team was professional, knowledgeable, and courteous from start to finish.',
+                name: 'Hamza Jamal',
+                url: 'https://www.google.com/maps/contrib/109051868812652201622/reviews?hl=en-GB',
+              },
+              {
+                quote: 'Very Responsible team . Very quick installation . Eng Talha Umair Khan is very Profesional and knows his work very well . They have a proactive approach . I am very satisfied with their services . And are highly recommended.',
+                name: 'Irfan Zahid',
+                url: 'https://www.google.com/maps/contrib/104874427455912356505/reviews?hl=en-GB',
+              },
+              {
+                quote: 'We had a 10kW solar system installed by Rahim & Sons Enterprises with a green meter, and we are blessed with amazing results, now paying zero electricity bills to WAPDA! Excellent installation, professional team, and outstanding post-installation services. Highly recommended!',
+                name: 'Dr Ayesha Khan',
+                url: 'https://www.google.com/maps/contrib/111610158499262505709/reviews?hl=en-GB',
+              },
+              {
+                quote: 'Great experience with Rahim & Sons Enterprises! Professional team, smooth installation, and excellent customer support. Truly satisfied with their solar services!',
+                name: 'Mahnoor Pervez',
+                url: 'https://www.google.com/maps/contrib/111610158499262505709/reviews?hl=en-GB', // ⚠️ duplicate - sahi link se replace karein
+              },
+              {
+                quote: 'Rahim & Sons provided excellent solar installation services. Their team was cooperative, skilled, and delivered quality work. Very satisfied with their service!',
+                name: 'Ali Murtaza Hashmi',
+                url: 'https://www.google.com/maps/contrib/114805814203899951378/reviews?hl=en-GB',
+              },
+              {
+                quote: 'Highly professional team with reliable solar solutions. The installation was completed perfectly, and their customer support was impressive. Definitely recommended!',
+                name: 'Mubasshir Ahmed',
+                url: 'https://www.google.com/maps/contrib/111444220806815477640/reviews?hl=en-GB',
+              },
+              {
+                quote: 'Very satisfied with Rahim & Sons Enterprises! Excellent workmanship, timely installation, and a friendly team. They truly deliver quality solar solutions at their best. Highly recommended!',
+                name: 'Muhammad Tariq',
+                url: 'https://www.google.com/maps/contrib/104372925821987052841/reviews?hl=en-GB',
+              },
+            ].map((t, i) => {
               const words = t.name.trim().split(/\s+/);
               const initials = words.length >= 2
                 ? `${words[0][0]}${words[words.length - 1][0]}`.toUpperCase()
@@ -777,38 +852,38 @@ export default function Home() {
                   </blockquote>
 
                   {/* Author footer */}
-               <figcaption className="mt-5 pt-4 border-t border-slate-100 flex items-center gap-3">
-  <a
-    href={t.url}
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label={`View ${t.name}'s Google review profile`}
-    className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-600 to-navy-900 text-white font-display font-bold text-xs flex items-center justify-center shrink-0 shadow-sm"
-  >
-    {initials}
-  </a>
-  <div className="min-w-0">
-    <a
-      href={t.url}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="block font-display font-bold text-navy-900 text-sm truncate hover:text-blue-600 transition-colors"
-    >
-      {t.name}
-    </a>
-    <a
-      href={t.url}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="flex items-center gap-1 text-[11px] text-slate-500 mt-0.5 hover:text-blue-600 transition-colors"
-    >
-      <svg className="w-3.5 h-3.5 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-        <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-      </svg>
-      <span>Verified Google Review</span>
-    </a>
-  </div>
-</figcaption>
+                  <figcaption className="mt-5 pt-4 border-t border-slate-100 flex items-center gap-3">
+                    <a
+                      href={t.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`View ${t.name}'s Google review profile`}
+                      className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-600 to-navy-900 text-white font-display font-bold text-xs flex items-center justify-center shrink-0 shadow-sm"
+                    >
+                      {initials}
+                    </a>
+                    <div className="min-w-0">
+                      <a
+                        href={t.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="block font-display font-bold text-navy-900 text-sm truncate hover:text-blue-600 transition-colors"
+                      >
+                        {t.name}
+                      </a>
+                      <a
+                        href={t.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1 text-[11px] text-slate-500 mt-0.5 hover:text-blue-600 transition-colors"
+                      >
+                        <svg className="w-3.5 h-3.5 text-blue-600 shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                          <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
+                        </svg>
+                        <span>Verified Google Review</span>
+                      </a>
+                    </div>
+                  </figcaption>
                 </figure>
               );
             })}
@@ -817,7 +892,7 @@ export default function Home() {
       </section>
 
       {/* ---------- 6. FAQ ---------- */}
-      <section className="py-20 sm:py-24 bg-white">
+      <section className="py-20 sm:py-24 bg-blue-50">
         <div className="w-full px-4 sm:px-6 lg:px-10 xl:px-14">
           <div className="text-center">
             <span className="text-blue-600 font-display font-bold text-xs uppercase tracking-widest">FAQ</span>
@@ -849,7 +924,7 @@ export default function Home() {
                 a: 'Yes. The initial technical assessment and quotation are free, with no obligation to proceed.',
               },
             ].map((item, i) => (
-              <details key={i} className="group bg-blue-50/60 rounded-xl border border-blue-100 p-5 open:bg-white open:shadow-md transition-all">
+              <details key={i} className="group bg-white rounded-xl border border-blue-200/80 p-5 open:shadow-md transition-all">
                 <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-display font-bold text-navy-900">
                   <span>{item.q}</span>
                   <svg
